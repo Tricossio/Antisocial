@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ANTISOCIAL BOLIVIA</title>
+
+<meta name="description"
+content="Moda urbana, gafas y merchandising personalizado en Bolivia">
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="images/logo.png" alt="Antisocial Bolivia">
+</div>
+
+<nav> 
+    
+
+<a href="#home">Home</a>
+
+<div class="dropdown">
+<button class="dropbtn">
+Ropa de Chica ▼
+</button>
+
+<div class="dropdown-content">
+<a href="#tops">Tops</a>
+<a href="#skirts">Faldas</a>
+<a href="#dresses">Vestidos</a>
+</div>
+
+</div>
+
+<a href="#glasses">Gafas</a>
+<a href="#events">Eventos</a>
+<a href="#socials">Redes</a>
+<a href="#cart">
+
+🛒 Carrito
+
+<span id="cart-count">0</span>
+
+</a>
+
+</nav>
+
+<div class="theme-container">
+
+☀️
+
+<label class="switch">
+
+<input
+type="checkbox"
+id="theme-toggle">
+
+<span class="slider-round"></span>
+
+</label>
+
+🌙
+
+</div>
+
+</header>
+
+<section class="brand-message">
+
+<h2>
+INSPIRED BY COOL PEOPLE LIKE YOU
+</h2>
+
+</section>
+
+<section id="home" class="hero">
+
+<div class="slider-container">
+
+<div class="slide active">
+
+<img src="Hero 3.jpeg">
+
+<img src="Hero 2.jpeg">
+
+<img src="Hero 1.jpeg">
+
+<div class="hero-text">
+
+<h1>NEW COLLECTION</h1>
+
+<p>
+Inspired by cool people like you
+</p>
+
+</div>
+
+</div>
+
+<div class="slide">
+
+<img src="Hero 2.jpeg">
+
+<div class="hero-text">
+
+<h1>SHADES COLLECTION</h1>
+
+<p>
+Cool sunglasses for cool people
+</p>
+
+</div>
+
+</div>
+
+<div class="slide">
+
+<img src="Hero 1.jpeg">
+
+<div class="hero-text">
+
+<h1>CUSTOM MERCH</h1>
+
+<p>
+Diseño y producción a medida
+</p>
+
+</div>
+
+</div>
+
+<button class="prev">
+❮
+</button>
+
+<button class="next">
+❯
+</button>
+
+<div class="slider-dots">
+
+<span class="dot active-dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+
+</div>
+
+</div>
+
+<a href="#collection" class="cta-btn">
+
+SHOP NOW
+
+</a>
+
+</section>
+
+<section id="about" class="about" data-aos="fade-up">
+
+<h2>WHO WE ARE</h2>
+
+<h3>
+Más que una marca.
+</h3>
+
+<p>
+
+Una mentalidad para inconformistas,
+creadores y aquellos que nunca encajan
+en los moldes.
+
+</p>
+
+</section>
+
+<section class="featured">
+
+<h2>
+FEATURED COLLECTION
+</h2>
+
+<p>
+Descubre nuestras prendas y accesorios más vendidos.
+</p>
+
+</section>
+
+<section id="collection">
+
+<h2>
+NEW COLLECTION
+</h2>
+
+<div class="products-grid">
+
+<div class="card">
+<img src="solar noir.jpeg">
+<h3>Solar Noir</h3>
+<p>150 Bs</p>
+<button onclick="addToCart('Solar Noir',150)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="top ivy.jpeg">
+<h3>Top Ivy</h3>
+<p>120 Bs</p>
+<button onclick="addToCart('Top Ivy',120)">
+Añadir
+</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="tops">
+
+<h2>TOPS</h2>
+
+<div class="products-grid">
+
+<div class="card">
+<img src="top ivy.jpeg">
+<h3>Top Ivy</h3>
+<p>120 Bs</p>
+<button onclick="addToCart('Top Ivy',120)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="top 2.jpeg">
+<h3>Top Kiwi</h3>
+<p>90 Bs</p>
+<button onclick="addToCart('Top Kiwi',90)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="top 3.jpeg">
+<h3>Top Asimétrico</h3>
+<p>100 Bs</p>
+<button onclick="addToCart('Top Asimétrico',100)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="top 4.jpeg">
+<h3>Top Eclipse</h3>
+<p>110 Bs</p>
+<button onclick="addToCart('Top Eclipse',110)">
+Añadir
+</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="skirts">
+
+<h2>FALDAS</h2>
+
+<div class="products-grid">
+
+<div class="card">
+<img src="falda 1.jpeg">
+<h3>Falda Urban</h3>
+<p>70 Bs</p>
+<button onclick="addToCart('Falda Urban',70)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="falda 2.jpeg">
+<h3>Falda Nova</h3>
+<p>90 Bs</p>
+<button onclick="addToCart('Falda Nova',90)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="falda 3.jpeg">
+<h3>Falda Eclipse</h3>
+<p>150 Bs</p>
+<button onclick="addToCart('Falda Eclipse',150)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="falda 4.jpeg">
+<h3>Falda Midnight</h3>
+<p>120 Bs</p>
+<button onclick="addToCart('Falda Midnight',120)">
+Añadir
+</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="dresses">
+
+<h2>VESTIDOS</h2>
+
+<div class="products-grid">
+
+<div class="card">
+<img src="vestido 1.jpeg">
+<h3>Vestido Aura</h3>
+<p>120 Bs</p>
+<button onclick="addToCart('Vestido Aura',120)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="vestido 2.jpeg">
+<h3>Vestido Velvet</h3>
+<p>150 Bs</p>
+<button onclick="addToCart('Vestido Velvet',150)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="vestido 3.jpeg">
+<h3>Vestido Luna</h3>
+<p>150 Bs</p>
+<button onclick="addToCart('Vestido Luna',150)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="vestido 4.jpeg">
+<h3>Vestido Nova</h3>
+<p>140 Bs</p>
+<button onclick="addToCart('Vestido Nova',140)">
+Añadir
+</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="glasses">
+
+<h2>GAFAS DE SOL</h2>
+
+<div class="products-grid">
+
+<div class="card">
+<img src="solar noir.jpeg">
+<h3>Solar Noir</h3>
+<p>150 Bs</p>
+<button onclick="addToCart('Solar Noir',150)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="gafas 2.jpeg">
+<h3>Rebel Vision</h3>
+<p>140 Bs</p>
+<button onclick="addToCart('Rebel Vision',140)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="gafas 3.jpeg">
+<h3>Midnight Blue</h3>
+<p>160 Bs</p>
+<button onclick="addToCart('Midnight Blue',160)">
+Añadir
+</button>
+</div>
+
+<div class="card">
+<img src="gafas 4.jpeg">
+<h3>Velvet Shadow</h3>
+<p>155 Bs</p>
+<button onclick="addToCart('Velvet Shadow',155)">
+Añadir
+</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="events">
+
+<h2>EVENTOS Y FESTIVALES</h2>
+
+<div class="events-grid">
+
+<div class="event-card">
+<h3>Diseño Personalizado</h3>
+<p>Creamos prendas exclusivas adaptadas a la identidad visual de cada marca.</p>
+</div>
+
+<div class="event-card">
+<h3>Merchandising Corporativo</h3>
+<p>Productos corporativos y promocionales que fortalecen la imagen de tu empresa.</p>
+</div>
+
+<div class="event-card">
+<h3>Producción a Medida</h3>
+<p>Te acompañamos desde la idea hasta la producción final cuidando materiales y acabados.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="cart">
+
+<h2>🛒 TU CARRITO</h2>
+
+<div id="cart-items"></div>
+
+<h3>
+TOTAL:
+<span id="cart-total">0</span> Bs
+</h3>
+
+<button id="clear-cart">
+Vaciar carrito
+</button>
+
+</section>
+
+<section id="socials">
+
+<h2>FOLLOW US</h2>
+
+<div class="social-icons">
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-linkedin"></i>
+</a>
+
+</div>
+
+</section>
+
+<section class="newsletter">
+
+<h2>
+JOIN THE COMMUNITY
+</h2>
+
+<p>
+Recibe novedades sobre nuevas colecciones y eventos.
+</p>
+
+<input
+type="email"
+placeholder="Tu correo">
+
+<button>
+SUSCRIBIRME
+</button>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 ANTISOCIAL BOLIVIA
+</p>
+
+</footer>
+
+<a href="#" class="whatsapp-btn">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<script src="app.js"></script>
+
+<script src="script.js"></script>
+
+<script>
+AOS.init();
+</script>
+
+</body>
+</html> 
